@@ -1,0 +1,3 @@
+1|250.00|food|12/04/2026|Pizza with boys
+2|240.00|transport|12/03/2026|cab fare
+3|350.00|food|12/03/2026|pizza
